@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.university.lms.controller.LoginController" style="-fx-background-color: #ecf0f1; -fx-padding: 40;">
+    
+    <Label text="University Library System" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    <Label text="Admin Login" style="-fx-font-size: 16px; -fx-text-fill: #7f8c8d;"/>
+    
+    <VBox spacing="15" maxWidth="300" style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 5; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+        <TextField fx:id="usernameField" promptText="Username" style="-fx-font-size: 14px; -fx-padding: 10;"/>
+        <PasswordField fx:id="passwordField" promptText="Password" style="-fx-font-size: 14px; -fx-padding: 10;"/>
+        <Label fx:id="errorLabel" textFill="red" visible="false"/>
+        <Button text="Login" onAction="#handleLogin" maxWidth="Infinity" style="-fx-background-color: #2980b9; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10; -fx-font-weight: bold;"/>
+    </VBox>
+</VBox>

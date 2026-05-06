@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.university.lms.controller.AdminDashboardController"
+            prefHeight="600.0" prefWidth="800.0">
+            
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20" style="-fx-background-color: #2c3e50; -fx-padding: 15;">
+            <Label text="University Library - Admin Dashboard" style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <TableView fx:id="bookTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="titleColumn" text="Title" prefWidth="250"/>
+                    <TableColumn fx:id="authorColumn" text="Author" prefWidth="200"/>
+                    <TableColumn fx:id="isbnColumn" text="ISBN" prefWidth="150"/>
+                    <TableColumn fx:id="priceColumn" text="Price" prefWidth="100"/>
+                    <TableColumn fx:id="copiesColumn" text="Copies" prefWidth="60"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 20; -fx-background-color: #ecf0f1;">
+            <TextField fx:id="bookTitleField" promptText="Book Title" prefWidth="150"/>
+            <TextField fx:id="bookAuthorField" promptText="Author" prefWidth="150"/>
+            <TextField fx:id="bookIsbnField" promptText="ISBN" prefWidth="120"/>
+            <TextField fx:id="bookPriceField" promptText="Price" prefWidth="80"/>
+            <TextField fx:id="bookCopiesField" promptText="Copies" prefWidth="60"/>
+            <Button text="Add Book" onAction="#handleAddBook" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+            <Button text="Delete Selected" onAction="#handleDeleteBook" style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
